@@ -12,7 +12,7 @@ All settings and related information of them are listed below.
 | Notification to muted players | `notification` | ON | `true` | `/realmute notify` |
 | Exclude OPs from muting all players | `excludeop` | ON | `true` | `/realmute muteop` |
 | Auto-mute players if they send banned words | `wordmute` | OFF | `false` | `/realmute wordmute` |
-| Blocking muted players' private messages | `banpm` | OFF | `false` | `/realmute banpm` |
+| Block muted players' private messages | `banpm` | OFF | `false` | `/realmute banpm` |
 | Auto-mute players if they flood the chat screen | `banspam` | OFF | `false` | `/realmute banspam` |
 | Mute players/Slice messages when players send lengthy messages | `banlengthy` | OFF | `false` | `/realmute banlengthy <mute|slice|off>` |
 | Muted players cannot use signs | `bansign` | OFF | `false` | `/realmute bansign` |
