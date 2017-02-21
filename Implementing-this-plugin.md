@@ -9,15 +9,15 @@ All settings and related information of them are listed below.
 
 | Setting Description | Flag in `config.yml` | Default configuration | Default key in `config.yml`| Related command |
 | :---: | :---: | :---: | :---: | :---: |
-| Notification to muted players | `notification` | ON | `true` | `/realmute notify` |
+| Notification to muted players | `notification` | ON | `true` | `/realmute notify <on|off|fake>` |
 | Exclude OPs from muting all players | `excludeop` | ON | `true` | `/realmute muteop` |
 | Auto-mute players if they send banned words | `wordmute` | OFF | `false` | `/realmute wordmute` |
 | Block muted players' private messages | `banpm` | OFF | `false` | `/realmute banpm` |
 | Auto-mute players if they flood the chat screen | `banspam` | OFF | `false` | `/realmute banspam` |
 | Mute players/Slice messages when players send lengthy messages | `banlengthy` | OFF | `false` | `/realmute banlengthy <mute|slice|off>` |
 | Muted players cannot use signs | `bansign` | OFF | `false` | `/realmute bansign` |
-| Mute devices/IPs alongside usernames | `muteuuidip` | OFF | `false` | `/realmute mutedevice` **(API 2.x only)** *-or-* `/realmute muteip` **(API 1.x only)** |
-| Spam threshold | `spamthreshold` | 1 second | `1` | `/realmute spamth <time>` |
+| Mute devices/IPs alongside usernames | `muteuuidip` | OFF | `false` | `/realmute mutedevice` **(API 2.0.0 and higher only)** *-or-* `/realmute muteip` **(API 1.x only)** |
+| Spam threshold | `spamthreshold` | OFF | `false` | `/realmute spamth <time>` |
 | Time limit of auto-mute | `automutetime` | OFF | `false` | `/realmute amtime <time>` |
 | length limit of chat messages | `lengthlimit` | OFF | `false` | `/realmute length <number of characters>` |
 
