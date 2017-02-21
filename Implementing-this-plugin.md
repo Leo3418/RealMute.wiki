@@ -1,5 +1,5 @@
 ### Installation
-You can find an archived Phar file of RealMute at the [Releases](https://github.com/Leo3418/RealMute/releases) page.  
+You can find an archived Phar file of RealMute at the [Releases](https://github.com/Leo3418/RealMute/releases) page. [Click here](https://github.com/Leo3418/RealMute/releases/latest) to go directly to the latest release.  
 Once you have finished downloading, put the Phar file under `/plugins` folder in your PocketMine-MP installation path, then restart PocketMine-MP or use other utility plugin to load RealMute.
 
 ### Configuration
