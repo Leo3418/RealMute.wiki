@@ -1,5 +1,5 @@
 Welcome to RealMute Wiki! Here is a place for you to learn all things you need to know to take full advantage on this software.  
-Contents of Wiki currently aims at **[RealMute Version 3.4.4](https://github.com/Leo3418/RealMute/releases/latest)**.
+Contents of Wiki currently aims at **[RealMute Version 3.5.0](https://github.com/Leo3418/RealMute/releases/latest)**.
 
 Click on links in "Pages" portion on the right to explore RealMute Wiki.
 
